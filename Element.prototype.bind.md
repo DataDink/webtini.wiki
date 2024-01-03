@@ -1,5 +1,5 @@
 
-View - Provides data binding for DOM elements
+# Description
 
 Extends the Element prototype with a `bind` method.
 Used to bind data to an element and all of its children.
@@ -9,9 +9,14 @@ The attribute is given a property name or dot(.) separated path on the data.
 The property on the data is set to the value of the attribute on the element.
 The element must be re-bound if the data changes.
 The `bind` attribute can be used to change the data source for a subtree.
-NOTE: property names are treated with case-insensitivity.
 
-The following HTML:
+> [!NOTE]
+> property names are treated with case-insensitivity.
+
+# Example
+
+### The following HTML:
+
 ```html
 <h1 bind-textContent="person.info.name"></h1>
 <ul bind="person.info">
@@ -19,7 +24,9 @@ The following HTML:
   <li bind-textContent="height"></li>
 </ul>
 ```
-When bound to the following data:
+
+### When bound to the following data:
+
 ```js
 document.body.bind({
   person: {
@@ -31,7 +38,9 @@ document.body.bind({
   }
 });
 ```
-Would render as:
+
+### Would render as:
+
 ```html
 <h1 bind-textContent="person.info.name">John Doe</h1>
 <ul bind="person.info">
