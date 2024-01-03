@@ -1,3 +1,7 @@
+# Requires
+
+* [https://github.com/DataDink/webtini/wiki/Element.prototype.bind](https://github.com/DataDink/webtini/wiki/Element.prototype.bind)
+
 # Description
 
   This class extends HTMLTemplateElement to render data to the DOM.
