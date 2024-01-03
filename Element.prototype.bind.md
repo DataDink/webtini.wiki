@@ -15,7 +15,7 @@ The `bind` attribute can be used to change the data source for a subtree.
 
 # Example
 
-### The following HTML:
+**The following HTML:**
 
 ```html
 <h1 bind-textContent="person.info.name"></h1>
@@ -25,7 +25,7 @@ The `bind` attribute can be used to change the data source for a subtree.
 </ul>
 ```
 
-### When bound to the following data:
+**When bound to the following data:**
 
 ```js
 document.body.bind({
@@ -39,7 +39,7 @@ document.body.bind({
 });
 ```
 
-### Would render as:
+**Would render as:**
 
 ```html
 <h1 bind-textContent="person.info.name">John Doe</h1>
