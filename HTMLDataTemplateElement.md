@@ -13,7 +13,7 @@
 
 # Example
 
-  ### The following code:
+  **The following code:**
 
   ```html
   <ul>
@@ -23,7 +23,7 @@
   </ul>
   ```
 
-  ### When bound to:
+  **When bound to:**
 
   ```js
   document.body.bind({ items: [
@@ -32,7 +32,7 @@
   ]});
   ```
 
-  ### Would render as:
+  **Would render as:**
 
   ```html
   <ul>
